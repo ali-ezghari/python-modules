@@ -28,7 +28,7 @@ def main() -> None:
             crew_size=6,
             power_level=85.5,
             oxygen_level=92.3,
-            is_operational=True,
+            # is_operational=True,
         )
         print("Valid station created:")
         print(f"ID: {instance.station_id}")
@@ -38,14 +38,14 @@ def main() -> None:
         print(f"Oxygen: {instance.oxygen_level}%")
         print(f"Status: {instance.is_operational}")
 
-        instance: PydanticModel = PydanticModel(
-            station_id="ddd",
-            name="fddd",
-            crew_size=30,
-            power_level=85.5,
-            oxygen_level=92.3,
-            is_operational=True,
-        )
+        # instance: PydanticModel = PydanticModel(
+        #     station_id="ddd",
+        #     name="fddd",
+        #     crew_size=30,
+        #     power_level=85.5,
+        #     oxygen_level=92.3,
+        #     is_operational=True,
+        # )
     except ValidationError as e:
         print("Expected validation error")
         print(e)
